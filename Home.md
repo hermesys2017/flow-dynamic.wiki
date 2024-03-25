@@ -1,4 +1,4 @@
-## 입력 데이터
+##  Input Data 구비 방법
 - [G2D 플러그인](https://github.com/floodmodel/G2D)을 통해 산출된 유속 격자 및 흐름 격자(Flow Direction) 결과물을 입력 데이터로 사용할 수 있습니다. 
 - 입력 데이터 좌표계(SRS) = EPSG 4326, 공간해상도(Spatial Resolution)=0.0001, Raster Format만 지원합니다.
 - 유속 격자와 흐름 격자는 동적으로 가시화 하기 위한 필수 파일입니다.
